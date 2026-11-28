@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: wazzefny
+    runtime: docker
+    plan: free
+    envVars:
+      - key: HUNTER_EVERY_HOURS
+        value: "6"
+      - key: FIRST_USER_ADMIN
+        value: "1"
